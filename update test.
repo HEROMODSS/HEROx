@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "title": "Update Available",
+  "subtitle": "New version ready",
+  "points": [
+    "Faster performance and bug fixes",
+    "Updated UI and improved stability"
+  ],
+  "cancel_text": "Later",
+  "update_text": "Update",
+  "update_link": "https://t.me/your_channel"
+}
